@@ -1,0 +1,8 @@
+{
+  "defaultProvider": "openai",
+  "defaultModel": "gpt-6.1-terra",
+  "theme": "dark",
+  "packages": [
+    "npm:@ollama/pi-web-search"
+  ]
+}

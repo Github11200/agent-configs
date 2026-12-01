@@ -1,0 +1,45 @@
+{
+  "model": "opus",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "high"
+    }
+  },
+  "theme": "auto",
+  "includeCoAuthoredBy": false,
+  "voice": {
+    "enabled": true,
+    "mode": "hold"
+  },
+  "env": {
+    "HERDR_ENV": "1"
+  },
+  "enabledPlugins": {
+    "ecc@ecc": true,
+    "clangd-lsp@claude-plugins-official": true,
+    "pstack@cursor-plugins": true,
+    "frontend-design@claude-plugins-official": true
+  },
+  "extraKnownMarketplaces": {
+    "ecc": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/affaan-m/ECC.git"
+      }
+    },
+    "cursor-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "cursor/plugins"
+      }
+    }
+  },
+  "pluginConfigs": {
+    "ecc@ecc": {
+      "options": {
+        "hooks_enabled": true,
+        "hook_profile": "standard"
+      }
+    }
+  }
+}
